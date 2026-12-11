@@ -1,5 +1,5 @@
 {% set name = "dbt-core" %}
-{% set version = "1.11.11b" %}
+{% set version = "1.11.17b" %}
 
 package:
   name: {{ name|lower }}
@@ -39,7 +39,7 @@ requirements:
     - protobuf >=5.0,<7.0
     - requests <3.0.0
     - pathspec >=0.9,<0.13
-    - sqlparse >=0.5.5,<0.6.0
+    - sqlparse >=0.5.5,<0.7.0
     - dbt-extractor >=0.5.0,<=0.6
     - packaging >20.9
     - pytz >=2015.7
